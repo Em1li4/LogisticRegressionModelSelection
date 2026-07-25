@@ -32,7 +32,7 @@ The workflow compares a baseline default Logistic Regression model against an op
 ## 📁 Repository Structure
 
 ```text
-LogisticRegressionModelSelection/
+Logistic-Regression-Model-Selection/
 ├── airbnbData_train.csv                      # Preprocessed Airbnb listing dataset
 ├── ModelSelectionForLogisticRegression.ipynb # Main Jupyter notebook containing the full ML pipeline
 ├── proyecto_model_best.pkl                   # Persistent best-performing trained model file
@@ -55,8 +55,8 @@ LogisticRegressionModelSelection/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Em1li4/LogisticRegressionModelSelection.git
-cd LogisticRegressionModelSelection
+git clone https://github.com/Em1li4/Logistic-Regression-Model-Selection.git
+cd Logistic-Regression-Model-Selection
 ```
 
 ### 2. Install Dependencies
